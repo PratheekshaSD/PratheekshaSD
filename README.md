@@ -36,7 +36,7 @@
 
 | project | what it does | stack |
 |---|---|---|
-| 🔁 [TickerFlow](https://github.com/PratheekshaSD/tickerflow) | stock market ETL pipeline with CI/CD + 17 automated tests | Airflow · PostgreSQL · Docker · GitHub Actions |
+| 🔁 [TickerFlow](https://github.com/PratheekshaSD/tickerflow) | stock market ETL pipeline with CI/CD + 17 automated tests | PostgreSQL · Docker · GitHub Actions |
 | 🌦️ [Windrose](https://github.com/PratheekshaSD/windrose) | multi-city weather + AQI pipeline with per-city fault isolation | Airflow TaskFlow · Docker Compose · Open-Meteo |
 | 🤖 [FinSync](https://github.com/PratheekshaSD/FinSync) | AI reconciliation agent for Razorpay payments vs bank statements | Python · Gemini AI |
 
